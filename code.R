@@ -4,5 +4,5 @@ ds <- data.frame(a=rnorm(10),
 summary(ds)
 library(ggplot2)
 ggplot(data=ds)+
-  geom_histogram(aes(x=a))+
+  geom_histogram(aes(x=a))
 
